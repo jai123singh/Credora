@@ -1,0 +1,46 @@
+{
+  "name": "credora",
+  "version": "0.1.0",
+  "description": "Credora: Decentralized credit scoring and lending protocol on Solana",
+  "scripts": {
+    "lint:fix": "prettier --write . && eslint . --ext .ts --fix",
+    "lint": "prettier --check . && eslint . --ext .ts",
+    "test": "anchor test",
+    "build": "anchor build",
+    "deploy:localnet": "anchor deploy --provider.cluster localnet",
+    "start:localnet": "solana-test-validator",
+    "idl": "anchor idl init --filepath target/idl/credora.json 7Aafjt83JfsPvRXAZdBtDjwaoPAJtoUnr18Ug4QMzYH3",
+    "idl:fetch": "anchor idl fetch 7Aafjt83JfsPvRXAZdBtDjwaoPAJtoUnr18Ug4QMzYH3 --output ./idls/credora.json",
+    "client:gen": "ts-node scripts/generate-client.ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.29.0",
+    "@solana/web3.js": "^1.95.2",
+    "@project-serum/anchor": "^0.29.0"
+  },
+  "devDependencies": {
+    "@types/chai": "^4.3.5",
+    "@types/mocha": "^10.0.1",
+    "@typescript-eslint/eslint-plugin": "^6.7.0",
+    "@typescript-eslint/parser": "^6.7.0",
+    "chai": "^4.3.7",
+    "eslint": "^8.49.0",
+    "mocha": "^10.2.0",
+    "prettier": "^3.0.3",
+    "ts-mocha": "^10.0.0",
+    "typescript": "^5.2.2",
+    "ts-node": "^10.9.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "solana",
+    "anchor",
+    "defi",
+    "credit",
+    "lending"
+  ],
+  "author": "Credora Team",
+  "license": "MIT OR Apache-2.0"
+}
